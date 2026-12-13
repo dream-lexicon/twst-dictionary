@@ -1,0 +1,22 @@
+[
+  {
+    "id": "riddle",
+    "name": "リドル・ローズハート",
+    "reading": "りどるろーずはーと",
+    "aliases": ["Riddle Rosehearts", "リドル"],
+    "category": "登場人物",
+    "description": "ハーツラビュル寮の寮長。",
+    "profile": {"所属": "ハーツラビュル寮", "身長": "160cm", "部活動": "馬術部"},
+    "analysis": "",
+    "related": ["heartslabyul"]
+  },
+  {
+    "id": "heartslabyul",
+    "name": "ハーツラビュル寮",
+    "reading": "はーつらびゅるりょう",
+    "aliases": ["ハーツラビュル", "Heartslabyul"],
+    "category": "学校・寮",
+    "description": "ナイトレイブンカレッジの寮の一つ。",
+    "related": ["riddle"]
+  }
+]
