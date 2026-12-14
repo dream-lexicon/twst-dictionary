@@ -198,6 +198,15 @@ function searchableText(content) {
     return node.textContent;
 }
 
+function makeEntryLink(t) {
+    const a = document.createElement('a');
+    a.textContent = t.name;
+    a.href = '?id=' + encodeURIComponent(t.id);
+    const row = document.createElement('div');
+    row.append(a);
+    return row;
+}
+
 function makeEntry(t) {
     const article = document.createElement('article');
     article.className = 'entry';
@@ -322,7 +331,7 @@ function render() {
             const entries = matching.filter(t => (t.category || 'その他') === category);
             const group = document.createElement('details');
             group.append(textElement('summary', `${category}（${entries.length}件）`));
-            for (const t of entries) group.append(makeEntry(t));
+            for (const t of entries) group.append(makeEntryLink(t));
             results.append(group);
         }
     } else if (mode === 'list') {
@@ -341,12 +350,12 @@ function render() {
                 last = group;
             }
 
-            results.append(makeEntry(t));
+            results.append(makeEntryLink(t));
         }
 
     } else {
         for (const t of matching) {
-            results.append(makeEntry(t));
+            results.append(makeEntryLink(t));
         }
     }
 }
